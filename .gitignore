@@ -1,0 +1,5 @@
+.claude/
+VOICE_QUALITY.md
+demo/out/qa/
+demo/out/frames/
+__pycache__/
