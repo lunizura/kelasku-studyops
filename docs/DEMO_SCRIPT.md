@@ -1,6 +1,8 @@
 # Demo script (about 2 min 30 s)
 
-Check the video length limit on Devpost before recording. For a two-minute limit, skip the scene marked *optional*.
+The entrant confirmed a length of 2 to 3 minutes, so the *optional* scene is included.
+
+`node demo/record.mjs` records this script from the real app, with the lines below as captions. That version runs 2 min 14 s, so its timings differ slightly from the table. It needs ffmpeg, and Playwright installed outside the app: `npm install --prefix ../cosmo-demo-tools playwright`. The steps below are for recording by hand.
 
 **Setup:** run `npm start`, open http://localhost:4173 in a clean browser window about 1280 px wide, and go to **My week > Delete everything** if anything is saved. The sample week's clock is frozen, so the numbers below should appear exactly. Rehearse once and check them.
 

@@ -1,0 +1,91 @@
+1
+00:00:03,500 --> 00:00:12,300
+Every student has a list of deadlines. What the list doesn’t tell you is whether there are enough hours to meet them.
+
+2
+00:00:12,300 --> 00:00:15,833
+You usually find that out the night before.
+
+3
+00:00:15,833 --> 00:00:22,367
+This is an invented student with four courses, a café job and a midterm on Friday.
+
+4
+00:00:22,367 --> 00:00:25,133
+It’s Monday, four in the afternoon.
+
+5
+00:00:25,133 --> 00:00:31,667
+KelasKu StudyOps takes the free time between classes and shifts and compares it with the work.
+
+6
+00:00:31,667 --> 00:00:39,333
+There are 18 hours 40 of work due by Friday morning, and 16 hours 10 to do it in.
+
+7
+00:00:39,333 --> 00:00:43,600
+It’s only Monday, so there is still time to act.
+
+8
+00:00:43,600 --> 00:00:49,000
+There are three kinds of fix. First, cut the work that costs least.
+
+9
+00:00:49,000 --> 00:00:55,900
+Working in deadline order would put about 7.8 grade points at risk. This plan risks about 4.2,
+
+10
+00:00:55,900 --> 00:01:01,300
+by doing half an hour of one problem set and protecting the midterm.
+
+11
+00:01:01,300 --> 00:01:07,467
+Or ask for more time. It finds the single extensions that would fix the week
+
+12
+00:01:07,467 --> 00:01:11,000
+and drafts the message in English or Indonesian.
+
+13
+00:01:11,000 --> 00:01:16,033
+It never invents an excuse. That line is left for the student.
+
+14
+00:01:16,033 --> 00:01:20,700
+Accept the cut, and now it fits, with nothing to spare.
+
+15
+00:01:20,700 --> 00:01:27,233
+Every block goes around classes and shifts, and the plan exports as a standard calendar file.
+
+16
+00:01:27,233 --> 00:01:34,133
+New work usually arrives as a syllabus or a chat message. Paste it in, English or Indonesian.
+
+17
+00:01:34,133 --> 00:01:39,900
+It shows what it found, what it assumed, and which lines it didn’t use.
+
+18
+00:01:39,900 --> 00:01:42,667
+One message from the class chat,
+
+19
+00:01:42,667 --> 00:01:46,933
+and the week is short again. You know straight away.
+
+20
+00:01:46,933 --> 00:01:52,333
+It also learns your pace. The guess for this essay was four hours.
+
+21
+00:01:52,333 --> 00:01:57,367
+The last three essays ran over, so it plans five hours ten.
+
+22
+00:01:57,367 --> 00:02:02,767
+It runs in the browser with no account, and nothing leaves the device.
+
+23
+00:02:02,767 --> 00:02:08,533
+KelasKu StudyOps: find out your week doesn’t fit while you can still change it.

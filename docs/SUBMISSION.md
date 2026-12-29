@@ -4,8 +4,9 @@ Nothing here has been registered, uploaded or submitted.
 
 ## Do these first
 
-- [ ] Run `npm test`. **The tests had not been run when this packet was written.** Fix any failure before going further.
-- [ ] Run `npm start` and go through [DEMO_SCRIPT.md](DEMO_SCRIPT.md) in a real browser, once at phone width and once in dark mode. **The interface had not been opened in a browser either.**
+- [x] Run `npm test`. 33 of 33 passed on 29 December 2026 (Node.js 24.22.1). Run it again after any change.
+- [x] Go through [DEMO_SCRIPT.md](DEMO_SCRIPT.md) in a real browser, at phone width and in dark mode. Done with a script in headless Chromium on 29 December 2026, at 1280 px and 375 px, light and dark: the numbers matched, nothing scrolled sideways, and there were no console errors or outside requests.
+- [ ] Open it once by hand in your own browser. No person has clicked through it yet, and only Chromium was checked.
 - [ ] Read the official Devpost rules. The page could not be opened while this was prepared. The facts below came from the entrant.
 
 | Rule | Status |
@@ -15,7 +16,8 @@ Nothing here has been registered, uploaded or submitted.
 | AI tools allowed | From the entrant. Check whether disclosure needs a set format |
 | Deadline: 19 January 2027 | From the entrant. **Check the time and time zone** |
 | Judging criteria and weights | Unknown |
-| Video length and hosting | Unknown |
+| Video length | 2 to 3 minutes. From the entrant. The recorded video is 2 min 14 s |
+| Video hosting | Unknown |
 | Public repository or live demo needed | Unknown |
 | Earliest date work may begin | Unknown. This project was started on 29 December 2026 |
 | Workshop attendance | Unknown. No attendance is claimed. Fill in only what you actually attended |
@@ -58,7 +60,7 @@ I built it with Claude, an AI assistant by Anthropic, in Claude Code. The app it
 
 ### Accomplishments
 
-> Add your own after running the project. Mention passing tests only once you have seen them pass.
+> Add your own after running the project. All 33 tests passed on 29 December 2026, so you can mention them once you have run them yourself.
 
 ### What we learned
 
@@ -84,8 +86,11 @@ I built it with Claude, an AI assistant by Anthropic, in Claude Code. The app it
 
 ## Assets to make
 
-- [ ] Demo video, following the script
-- [ ] Screenshot 1: sample week, headline and the three fix cards
-- [ ] Screenshot 2: the seven-day plan after **Use this plan**
-- [ ] Screenshot 3: **Add work** with the example text results
+These files are on this computer only, in `demo/out/`. They have not been committed or uploaded.
+
+- [x] Demo video: `kelasku-demo.mp4`, 1920 × 1080, 2 min 14 s, with captions on screen and **no sound**
+- [ ] Optional: record a voice-over. The captions are the words to say, and `kelasku-demo.srt` has the timings. If you upload the video as it is, leave the `.srt` out, or the captions will show twice
+- [x] Screenshot 1 (`screenshots/1-short-and-fixes.png`): sample week, headline and the three fix cards
+- [x] Screenshot 2 (`screenshots/2-seven-day-plan.png`): the seven-day plan after **Use this plan**
+- [x] Screenshot 3 (`screenshots/3-add-work.png`): **Add work** with the example text results
 - [ ] Put your name in `LICENSE`, if you want it public
