@@ -1,0 +1,13 @@
+{
+  "name": "kelasku-studyops",
+  "version": "1.0.0",
+  "description": "Capacity planning for students: find out your week does not fit before it breaks.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

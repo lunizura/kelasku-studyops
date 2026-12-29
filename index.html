@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Find out whether your week fits before it breaks.">
+  <title>KelasKu StudyOps</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23257de0'/%3E%3Cpath d='M4 11V5m4 6V8m4 3V3' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <p class="brand">KelasKu <span>StudyOps</span></p>
+    <nav aria-label="Main">
+      <button type="button" data-view="forecast">Forecast</button>
+      <button type="button" data-view="add">Add work</button>
+      <button type="button" data-view="tasks">Tasks</button>
+      <button type="button" data-view="week">My week</button>
+    </nav>
+  </header>
+  <div id="banner"></div>
+  <p id="status" role="status"></p>
+  <main id="main" tabindex="-1">
+    <noscript>KelasKu StudyOps needs JavaScript to build your plan.</noscript>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <footer>Saved in this browser only. Nothing is sent anywhere.</footer>
+</body>
+</html>
